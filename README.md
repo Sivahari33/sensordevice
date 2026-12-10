@@ -29,8 +29,8 @@ Step 7: Save and run the application.
 ```
 /*
 Program to print the avaliable sensor in android mobile devices”.
-Developed by: Ahamed Sahul Hameed M
-Registeration Number : 212224040016
+Developed by: SIVAHARIBALAN K
+Registeration Number : 212224220103
 */
 ```
 MainActivity.java
