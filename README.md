@@ -175,7 +175,8 @@ activity_main.xml
 ```
 ## OUTPUT
 
-<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/63a2626d-e03b-4fe7-b64f-5d1c537da9ee" />
+<img width="1256" height="672" alt="image" src="https://github.com/user-attachments/assets/8a401e7e-7ece-49db-aba3-fa68d94e9204" />
+
 
 
 
